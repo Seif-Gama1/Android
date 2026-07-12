@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="jobs_array">
+        <item>Software Engineer</item>
+        <item>Teacher</item>
+        <item>Doctor</item>
+        <item>Sales Representative</item>
+        <item>Graphic Designer</item>
+    </string-array>
+
+    <string-array name="countries_array">
+        <item>United States</item>
+        <item>United Kingdom</item>
+        <item>Germany</item>
+        <item>India</item>
+        <item>Nigeria</item>
+    </string-array>
+
+</resources>
